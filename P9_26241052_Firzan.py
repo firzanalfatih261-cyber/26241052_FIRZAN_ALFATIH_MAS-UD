@@ -24,7 +24,7 @@ else:
 print("Nama        :", nama)
 print("NIM         :", nim)
 print("Nilai Akhir :", nilai)
-print("Kehadiran   :", kehadiran)
+print("Kehadiran   :",f"{kehadiran}%")
 print("Nilai Huruf :", huruf)
 print("Status      :", status)
 
